@@ -1,0 +1,11 @@
+file,URL,sha256
+GeoLookup.csv,https://raw.githubusercontent.com/nychealth/EHDP-data/production/geography/GeoLookup.csv,36518744bd419ab6b2abd6af1c1a46bce1bb53cc120c667d3baf25ad3b3b75e7
+UHF42.geojson,https://raw.githubusercontent.com/nychealth/EHDP-data/production/geography/UHF42.geojson,adfb6f3c1f8460fa90cd8d24f777ffdc85f01c72602f4600c266dd18cad0831e
+TimePeriods.json,https://raw.githubusercontent.com/nychealth/EHDP-data/production/indicators/metadata/TimePeriods.json,45f787961f8038da9c417d2a7be4bd65881eb3cd14ee3458c18db4cd77314d8f
+metadata.json,https://raw.githubusercontent.com/nychealth/EHDP-data/production/indicators/metadata/metadata.json,fa74ffcce074ea8660d77ff36a629ba349266a463b52f68bc5970de9cd478084
+LICENSE,https://raw.githubusercontent.com/nychealth/EHDP-data/production/LICENSE,50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a
+103.json,https://raw.githubusercontent.com/nychealth/EHDP-data/production/indicators/data/103.json,80b9ba73f7c98adc344716270db775f94e4ab7a545d65edd7382e847e4c3215f
+2023.json,https://raw.githubusercontent.com/nychealth/EHDP-data/production/indicators/data/2023.json,d5d63b7389705479e821cabb723ead4130b9138c8f1604b07ec488eae276e8c9
+2024.json,https://raw.githubusercontent.com/nychealth/EHDP-data/production/indicators/data/2024.json,0882383c83401c647836a51cc1f94ae47649e0284cc9b2abdaa4e8f52b66e8a6
+2025.json,https://raw.githubusercontent.com/nychealth/EHDP-data/production/indicators/data/2025.json,639f096855e283366af0df473cbe26d0ba06f37dec686fc1c727961d12956207
+2380.json,https://raw.githubusercontent.com/nychealth/EHDP-data/production/indicators/data/2380.json,c82e2495b112dd9428988c4cdaa7e8160e224ea1a4cc488443e68915e8142f5a

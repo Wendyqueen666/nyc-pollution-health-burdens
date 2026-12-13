@@ -1,0 +1,13 @@
+rule,slots,hits,high_total,mean_future_rate,boundary_tie
+air,8,0,11,25.2375,True
+air,11,1,11,42.731818181818184,False
+air,14,4,11,64.74642857142858,False
+poverty,8,7,11,132.3,False
+poverty,11,9,11,121.46363636363638,False
+poverty,14,10,11,108.20357142857144,False
+combined,8,6,11,127.54375,False
+combined,11,8,11,117.07272727272726,False
+combined,14,9,11,105.6892857142857,False
+ed,8,8,11,145.25625,False
+ed,11,10,11,133.64545454545453,False
+ed,14,11,11,123.66071428571429,False

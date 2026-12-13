@@ -1,0 +1,43 @@
+GeoID,Name,air,poverty,ed,late_ed,late_high,combined,selected_air,selected_poverty,selected_combined,selected_ed
+101,Kingsbridge - Riverdale,34.92063492063492,15.552825,58.65,45.75,False,17.5,False,False,False,False
+102,Northeast Bronx,41.269841269841265,15.314875,128.175,106.3,True,18.5,False,False,False,True
+103,Fordham - Bronx Pk,49.206349206349216,31.514775,149.175,119.75,True,30.0,False,True,True,True
+104,Pelham - Throgs Neck,45.23809523809524,22.5113,114.825,91.15,True,25.25,False,False,False,False
+105,Crotona - Tremont,67.06349206349208,39.07355,213.75,165.6,True,34.0,False,True,True,True
+106,High Bridge - Morrisania,72.22222222222221,38.009575,240.55,173.7,True,35.5,False,True,True,True
+107,Hunts Point - Mott Haven,73.01587301587303,40.490775,265.6,188.95,True,37.0,True,True,True,True
+201,Greenpoint,88.0952380952381,22.677,51.75,36.75,False,33.75,True,False,True,False
+202,Downtown - Heights - Slope,73.4126984126984,14.97215,67.4,43.349999999999994,False,25.5,True,False,False,False
+203,Bedford Stuyvesant - Crown Heights,53.17460317460317,25.168599999999998,167.425,107.7,True,27.5,False,True,False,True
+204,East New York,45.23809523809524,28.166800000000002,178.1,112.5,True,27.75,False,True,True,True
+205,Sunset Park,61.11111111111112,28.966549999999998,46.699999999999996,35.2,False,30.5,False,True,True,False
+206,Borough Park,39.682539682539684,25.878225,24.55,19.1,False,24.5,False,True,False,False
+207,East Flatbush - Flatbush,40.476190476190474,16.478475,108.4,82.35,False,20.0,False,False,False,False
+208,Canarsie - Flatlands,15.079365079365077,11.872275,86.1,65.65,False,9.0,False,False,False,False
+209,Bensonhurst - Bay Ridge,26.984126984126988,14.811375,20.925,16.15,False,13.5,False,False,False,False
+210,Coney Island - Sheepshead Bay,11.11111111111111,19.30885,49.425,33.25,False,14.75,False,False,False,False
+211,Williamsburg - Bushwick,71.82539682539684,30.136825,164.15,91.69999999999999,True,33.5,False,True,True,True
+301,Washington Heights,59.12698412698412,22.4939,73.6,50.85,False,26.5,False,False,False,False
+302,Central Harlem - Morningside Heights,70.63492063492065,27.7046,227.125,150.9,True,31.0,False,True,True,True
+303,East Harlem,71.03174603174602,34.2018,269.425,171.0,True,34.0,False,True,True,True
+304,Upper West Side,80.15873015873015,10.880725,55.025,25.65,False,21.75,True,False,False,False
+305,Upper East Side,88.0952380952381,6.05015,18.575,15.0,False,18.75,True,False,False,False
+306,Chelsea - Clinton,98.41269841269843,12.6456,48.1,33.3,False,26.5,True,False,False,False
+307,Gramercy Park - Murray Hill,98.80952380952381,8.475774999999999,34.525,17.9,False,23.5,True,False,False,False
+308,Greenwich Village - SoHo,94.84126984126985,9.267949999999999,13.925,8.3,False,23.0,True,False,False,False
+309,Union Square - Lower East Side,88.88888888888889,21.455075,74.44999999999999,41.75,False,33.0,True,False,True,False
+310,Lower Manhattan,91.26984126984128,10.219675,52.025000000000006,23.25,False,23.5,True,False,False,False
+401,Long Island City - Astoria,80.15873015873015,14.0306,54.575,35.85,False,25.25,True,False,False,False
+402,West Queens,63.88888888888888,15.6938,37.2,26.6,False,24.0,False,False,False,False
+403,Flushing - Clearview,38.888888888888886,15.516275,21.625,15.95,False,17.5,False,False,False,False
+404,Bayside - Little Neck,18.253968253968257,7.858425,13.925,14.7,False,6.0,False,False,False,False
+405,Ridgewood - Forest Hills,42.857142857142854,11.062850000000001,33.225,22.7,False,14.5,False,False,False,False
+406,Fresh Meadows,27.777777777777775,13.20625,34.3,21.35,False,12.5,False,False,False,False
+407,Southwest Queens,22.22222222222222,13.18235,47.65,37.0,False,11.0,False,False,False,False
+408,Jamaica,29.365079365079367,13.32395,74.2,53.7,False,13.5,False,False,False,False
+409,Southeast Queens,13.492063492063494,6.60905,49.7,35.6,False,3.5,False,False,False,False
+410,Rockaways,3.174603174603174,18.905549999999998,108.325,87.65,False,13.0,False,False,False,False
+501,Port Richmond,30.158730158730155,21.002375,120.875,82.0,False,20.0,False,False,False,True
+502,Stapleton - St. George,11.11111111111111,18.495675,89.5,63.95,False,13.75,False,False,False,False
+503,Willowbrook,14.285714285714286,9.409825000000001,35.1,23.55,False,6.5,False,False,False,False
+504,South Beach - Tottenville,3.968253968253969,7.4579,24.825,17.8,False,2.5,False,False,False,False

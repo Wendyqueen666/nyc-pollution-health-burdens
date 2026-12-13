@@ -1,0 +1,421 @@
+GeoID,year,pm25,no2,bc,ed,visits,poverty,Name,Borough,air,air_hi,ed_hi,both,group,poverty_hi
+101,2016,7.5,16.04,0.81,78.3,559.0,16.2603,Kingsbridge - Riverdale,Bronx,32.93650793650794,False,False,False,Neither,False
+102,2016,7.55,17.52,0.85,145.7,2231.0,15.526,Northeast Bronx,Bronx,39.682539682539684,False,True,False,Asthma only,False
+103,2016,7.57,17.93,0.87,182.1,3560.0,32.7144,Fordham - Bronx Pk,Bronx,46.03174603174603,False,True,False,Asthma only,True
+104,2016,7.5,17.92,0.88,136.8,3250.0,23.4716,Pelham - Throgs Neck,Bronx,43.25396825396825,False,True,False,Asthma only,False
+105,2016,8.18,20.37,1.07,244.1,3901.0,41.4198,Crotona - Tremont,Bronx,68.65079365079364,False,True,False,Asthma only,True
+106,2016,8.16,21.08,1.03,275.3,4507.0,39.2843,High Bridge - Morrisania,Bronx,68.65079365079364,False,True,False,Asthma only,True
+107,2016,8.26,19.91,1.03,309.1,3244.0,42.2091,Hunts Point - Mott Haven,Bronx,66.26984126984127,False,True,False,Asthma only,True
+201,2016,9.46,21.44,1.21,65.8,602.0,24.5508,Greenpoint,Brooklyn,84.92063492063491,True,False,False,Air only,False
+202,2016,8.86,21.65,1.05,77.2,1435.0,15.8976,Downtown - Heights - Slope,Brooklyn,77.77777777777777,True,False,False,Air only,False
+203,2016,7.94,20.2,0.84,209.2,5327.0,26.4516,Bedford Stuyvesant - Crown Heights,Brooklyn,55.158730158730165,False,True,False,Asthma only,True
+204,2016,7.8,18.26,0.84,205.5,2840.0,29.8239,East New York,Brooklyn,48.01587301587302,False,True,False,Asthma only,True
+205,2016,8.4,19.32,0.98,49.8,497.0,32.3652,Sunset Park,Brooklyn,62.69841269841269,False,False,False,Neither,True
+206,2016,7.45,18.87,0.74,27.5,668.0,27.2489,Borough Park,Brooklyn,36.50793650793651,False,False,False,Neither,True
+207,2016,7.64,18.86,0.78,123.7,2885.0,17.7639,East Flatbush - Flatbush,Brooklyn,45.23809523809524,False,False,False,Neither,False
+208,2016,7.12,15.3,0.69,98.6,1535.0,12.6851,Canarsie - Flatlands,Brooklyn,18.253968253968257,False,False,False,Neither,False
+209,2016,7.11,17.78,0.75,23.7,402.0,15.434,Bensonhurst - Bay Ridge,Brooklyn,27.38095238095238,False,False,False,Neither,False
+210,2016,6.75,15.62,0.66,56.9,1214.0,20.0486,Coney Island - Sheepshead Bay,Brooklyn,10.317460317460316,False,False,False,Neither,False
+211,2016,8.67,20.82,0.99,206.8,3302.0,31.4868,Williamsburg - Bushwick,Brooklyn,70.63492063492065,False,True,False,Asthma only,True
+301,2016,7.81,19.85,1.01,90.4,1973.0,25.0043,Washington Heights,Manhattan,58.730158730158735,False,False,False,Neither,False
+302,2016,7.95,22.19,1.07,269.4,3761.0,29.9494,Central Harlem - Morningside Heights,Manhattan,72.22222222222221,False,True,False,Asthma only,True
+303,2016,8.19,22.19,1.1,317.4,2806.0,33.8196,East Harlem,Manhattan,78.17460317460318,True,True,True,Both,True
+304,2016,8.49,23.15,1.14,64.2,1159.0,11.2269,Upper West Side,Manhattan,82.53968253968253,True,False,False,Air only,False
+305,2016,9.07,24.81,1.33,20.3,340.0,6.6673,Upper East Side,Manhattan,90.47619047619048,True,False,False,Air only,False
+306,2016,10.32,28.36,1.49,51.0,687.0,12.3453,Chelsea - Clinton,Manhattan,97.61904761904762,True,False,False,Air only,False
+307,2016,10.76,30.14,1.48,43.0,456.0,8.8647,Gramercy Park - Murray Hill,Manhattan,98.41269841269843,True,False,False,Air only,False
+308,2016,9.52,25.93,1.5,17.9,128.0,8.7967,Greenwich Village - SoHo,Manhattan,95.23809523809524,True,False,False,Air only,False
+309,2016,9.02,24.49,1.29,81.1,1348.0,21.5454,Union Square - Lower East Side,Manhattan,88.0952380952381,True,False,False,Air only,False
+310,2016,9.53,26.15,1.08,60.6,263.0,10.8505,Lower Manhattan,Manhattan,90.07936507936509,True,False,False,Air only,False
+401,2016,8.65,20.91,1.08,68.9,1120.0,15.5275,Long Island City - Astoria,Queens,76.58730158730158,True,False,False,Air only,False
+402,2016,8.14,20.53,0.96,41.2,1558.0,17.9702,West Queens,Queens,61.904761904761905,False,False,False,Neither,False
+403,2016,7.22,18.24,0.79,24.6,511.0,15.9299,Flushing - Clearview,Queens,37.6984126984127,False,False,False,Neither,False
+404,2016,6.88,16.43,0.77,16.7,119.0,7.83,Bayside - Little Neck,Queens,22.61904761904762,False,False,False,Neither,False
+405,2016,7.56,18.65,0.79,40.5,777.0,12.3488,Ridgewood - Forest Hills,Queens,44.04761904761905,False,False,False,Neither,False
+406,2016,7.03,18.09,0.77,40.6,318.0,13.6017,Fresh Meadows,Queens,31.349206349206344,False,False,False,Neither,False
+407,2016,7.02,17.8,0.72,50.4,1147.0,14.4169,Southwest Queens,Queens,23.015873015873016,False,False,False,Neither,False
+408,2016,6.99,17.56,0.76,88.0,2151.0,14.8061,Jamaica,Queens,24.603174603174608,False,False,False,Neither,False
+409,2016,6.51,16.16,0.67,57.7,937.0,7.0622,Southeast Queens,Queens,11.507936507936508,False,False,False,Neither,False
+410,2016,5.98,11.72,0.56,119.9,1032.0,19.1597,Rockaways,Queens,3.174603174603174,False,False,False,Neither,False
+501,2016,7.3,17.47,0.75,121.0,604.0,21.9744,Port Richmond,Staten Island,27.38095238095238,False,False,False,Neither,False
+502,2016,6.8,14.93,0.67,90.5,835.0,18.9938,Stapleton - St. George,Staten Island,10.714285714285714,False,False,False,Neither,False
+503,2016,7.1,14.11,0.73,32.1,210.0,9.3945,Willowbrook,Staten Island,16.666666666666668,False,False,False,Neither,False
+504,2016,6.59,11.52,0.62,29.0,415.0,7.7263,South Beach - Tottenville,Staten Island,4.761904761904762,False,False,False,Neither,False
+101,2017,7.41,17.28,0.76,52.1,394.0,15.1863,Kingsbridge - Riverdale,Bronx,37.3015873015873,False,False,False,Neither,False
+102,2017,7.46,18.87,0.82,117.7,1900.0,14.8694,Northeast Bronx,Bronx,49.603174603174594,False,True,False,Asthma only,False
+103,2017,7.52,19.15,0.85,135.0,2835.0,32.5604,Fordham - Bronx Pk,Bronx,53.17460317460317,False,True,False,Asthma only,True
+104,2017,7.52,18.72,0.8,108.1,2618.0,22.8396,Pelham - Throgs Neck,Bronx,47.61904761904762,False,True,False,Asthma only,False
+105,2017,8.16,21.12,0.94,197.5,3236.0,39.3054,Crotona - Tremont,Bronx,70.23809523809524,False,True,False,Asthma only,True
+106,2017,8.16,21.66,0.98,231.8,3882.0,38.6712,High Bridge - Morrisania,Bronx,75.0,True,True,True,Both,True
+107,2017,8.26,20.39,1.02,260.2,2788.0,41.3731,Hunts Point - Mott Haven,Bronx,73.80952380952381,True,True,True,Both,True
+201,2017,8.98,21.19,1.1,46.5,462.0,22.7931,Greenpoint,Brooklyn,86.5079365079365,True,False,False,Air only,False
+202,2017,8.35,21.12,0.91,63.9,1238.0,15.0238,Downtown - Heights - Slope,Brooklyn,71.42857142857143,False,False,False,Neither,False
+203,2017,7.53,20.08,0.78,150.4,4109.0,25.9243,Bedford Stuyvesant - Crown Heights,Brooklyn,53.17460317460317,False,True,False,Asthma only,True
+204,2017,7.52,18.31,0.73,163.7,2464.0,28.5593,East New York,Brooklyn,42.06349206349206,False,True,False,Asthma only,True
+205,2017,8.09,18.87,0.86,48.3,450.0,29.9671,Sunset Park,Brooklyn,57.539682539682545,False,False,False,Neither,True
+206,2017,7.27,18.81,0.68,20.7,493.0,26.7097,Borough Park,Brooklyn,36.904761904761905,False,False,False,Neither,True
+207,2017,7.36,18.83,0.69,100.3,2412.0,17.0268,East Flatbush - Flatbush,Brooklyn,40.476190476190474,False,False,False,Neither,False
+208,2017,7.02,15.64,0.58,80.3,1318.0,12.2043,Canarsie - Flatlands,Brooklyn,13.095238095238095,False,False,False,Neither,False
+209,2017,7.06,17.69,0.66,18.1,302.0,14.901,Bensonhurst - Bay Ridge,Brooklyn,26.984126984126988,False,False,False,Neither,False
+210,2017,6.83,16.08,0.56,50.3,1140.0,19.3089,Coney Island - Sheepshead Bay,Brooklyn,11.11111111111111,False,False,False,Neither,False
+211,2017,8.22,20.69,0.94,152.8,2550.0,30.5303,Williamsburg - Bushwick,Brooklyn,69.44444444444446,False,True,False,Asthma only,True
+301,2017,7.79,20.56,0.92,73.1,1675.0,23.4956,Washington Heights,Manhattan,61.5079365079365,False,False,False,Neither,False
+302,2017,7.93,22.64,0.97,209.5,3217.0,28.498,Central Harlem - Morningside Heights,Manhattan,72.61904761904762,False,True,False,Asthma only,True
+303,2017,8.11,22.41,0.96,263.5,2440.0,34.3108,East Harlem,Manhattan,73.01587301587303,False,True,False,Asthma only,True
+304,2017,8.33,23.39,1.0,58.6,1084.0,11.219,Upper West Side,Manhattan,81.34920634920634,True,False,False,Air only,False
+305,2017,8.85,25.04,1.01,16.6,280.0,6.2023,Upper East Side,Manhattan,87.3015873015873,True,False,False,Air only,False
+306,2017,9.91,28.46,1.18,46.0,675.0,13.147,Chelsea - Clinton,Manhattan,97.61904761904762,True,False,False,Air only,False
+307,2017,10.33,30.31,1.11,31.1,378.0,8.8056,Gramercy Park - Murray Hill,Manhattan,98.41269841269843,True,False,False,Air only,False
+308,2017,9.02,25.62,1.24,10.6,79.0,9.7441,Greenwich Village - SoHo,Manhattan,96.03174603174604,True,False,False,Air only,False
+309,2017,8.52,24.2,1.08,70.6,1193.0,21.3454,Union Square - Lower East Side,Manhattan,88.0952380952381,True,False,False,Air only,False
+310,2017,9.01,25.82,1.0,43.1,216.0,10.0941,Lower Manhattan,Manhattan,89.28571428571429,True,False,False,Air only,False
+401,2017,8.42,20.99,1.05,53.5,903.0,14.6061,Long Island City - Astoria,Queens,80.15873015873015,True,False,False,Air only,False
+402,2017,7.93,20.56,0.91,36.2,1363.0,16.0753,West Queens,Queens,61.5079365079365,False,False,False,Neither,False
+403,2017,7.27,18.5,0.72,21.8,454.0,15.8553,Flushing - Clearview,Queens,36.50793650793651,False,False,False,Neither,False
+404,2017,7.03,16.59,0.62,13.3,97.0,8.598,Bayside - Little Neck,Queens,17.46031746031746,False,False,False,Neither,False
+405,2017,7.32,18.65,0.72,30.6,647.0,11.2021,Ridgewood - Forest Hills,Queens,38.492063492063494,False,False,False,Neither,False
+406,2017,7.05,18.11,0.64,33.7,270.0,13.3028,Fresh Meadows,Queens,25.793650793650798,False,False,False,Neither,False
+407,2017,6.94,17.95,0.63,49.5,1127.0,13.5201,Southwest Queens,Queens,21.03174603174603,False,False,False,Neither,False
+408,2017,7.08,17.69,0.66,73.7,1925.0,13.4598,Jamaica,Queens,27.777777777777775,False,False,False,Neither,False
+409,2017,6.75,16.44,0.58,49.6,845.0,6.9256,Southeast Queens,Queens,11.507936507936508,False,False,False,Neither,False
+410,2017,6.32,12.66,0.37,99.1,982.0,19.4786,Rockaways,Queens,3.174603174603174,False,False,False,Neither,False
+501,2017,7.19,16.98,0.75,107.3,577.0,22.1325,Port Richmond,Staten Island,31.74603174603175,False,False,False,Neither,False
+502,2017,6.8,14.63,0.63,85.7,834.0,18.6667,Stapleton - St. George,Staten Island,12.301587301587304,False,False,False,Neither,False
+503,2017,7.05,13.86,0.65,33.2,239.0,9.5701,Willowbrook,Staten Island,17.857142857142858,False,False,False,Neither,False
+504,2017,6.58,11.7,0.54,24.0,362.0,7.6525,South Beach - Tottenville,Staten Island,3.968253968253969,False,False,False,Neither,False
+101,2018,6.95,15.77,0.73,60.2,412.0,15.689,Kingsbridge - Riverdale,Bronx,32.93650793650794,False,False,False,Neither,False
+102,2018,6.99,16.16,0.77,125.7,1957.0,15.574,Northeast Bronx,Bronx,38.095238095238095,False,True,False,Asthma only,False
+103,2018,7.19,17.25,0.79,155.8,3067.0,31.4256,Fordham - Bronx Pk,Bronx,48.01587301587302,False,True,False,Asthma only,True
+104,2018,7.0,16.89,0.74,112.1,2572.0,22.1208,Pelham - Throgs Neck,Bronx,41.666666666666664,False,False,False,Neither,False
+105,2018,7.53,19.76,0.86,224.2,3512.0,38.6135,Crotona - Tremont,Bronx,64.68253968253968,False,True,False,Asthma only,True
+106,2018,7.68,20.83,0.88,235.8,3832.0,37.4782,High Bridge - Morrisania,Bronx,71.42857142857143,False,True,False,Asthma only,True
+107,2018,7.85,20.23,0.91,256.0,2629.0,39.7266,Hunts Point - Mott Haven,Bronx,74.20634920634922,False,True,False,Asthma only,True
+201,2018,8.72,21.93,1.01,51.5,458.0,22.1113,Greenpoint,Brooklyn,88.0952380952381,True,False,False,Air only,False
+202,2018,7.85,21.14,0.87,71.3,1336.0,14.8302,Downtown - Heights - Slope,Brooklyn,75.0,True,False,False,Air only,False
+203,2018,7.27,19.42,0.74,175.2,4414.0,24.6951,Bedford Stuyvesant - Crown Heights,Brooklyn,52.777777777777786,False,True,False,Asthma only,True
+204,2018,7.06,17.56,0.68,183.1,2561.0,27.2737,East New York,Brooklyn,44.44444444444444,False,True,False,Asthma only,True
+205,2018,7.72,19.67,0.79,46.8,429.0,27.7547,Sunset Park,Brooklyn,61.5079365079365,False,False,False,Neither,True
+206,2018,6.99,18.11,0.64,28.3,653.0,25.6119,Borough Park,Brooklyn,41.269841269841265,False,False,False,Neither,True
+207,2018,7.04,17.9,0.65,117.5,2608.0,16.2596,East Flatbush - Flatbush,Brooklyn,42.857142857142854,False,False,False,Neither,False
+208,2018,6.7,14.48,0.55,84.2,1304.0,11.5802,Canarsie - Flatlands,Brooklyn,17.46031746031746,False,False,False,Neither,False
+209,2018,6.67,16.86,0.6,20.9,337.0,15.2999,Bensonhurst - Bay Ridge,Brooklyn,23.80952380952381,False,False,False,Neither,False
+210,2018,6.55,14.35,0.51,47.3,1059.0,19.6087,Coney Island - Sheepshead Bay,Brooklyn,10.714285714285714,False,False,False,Neither,False
+211,2018,8.11,20.95,0.88,158.7,2469.0,30.0246,Williamsburg - Bushwick,Brooklyn,76.98412698412699,True,True,True,Both,True
+301,2018,7.32,19.73,0.82,75.3,1629.0,21.4879,Washington Heights,Manhattan,58.730158730158735,False,False,False,Neither,False
+302,2018,7.53,21.66,0.83,218.6,3233.0,27.1374,Central Harlem - Morningside Heights,Manhattan,69.04761904761905,False,True,False,Asthma only,True
+303,2018,7.39,20.91,0.83,262.4,2399.0,34.5624,East Harlem,Manhattan,65.47619047619048,False,True,False,Asthma only,True
+304,2018,8.16,22.22,0.88,56.0,982.0,10.6213,Upper West Side,Manhattan,82.14285714285714,True,False,False,Air only,False
+305,2018,8.68,23.42,0.92,18.0,299.0,5.8354,Upper East Side,Manhattan,87.3015873015873,True,False,False,Air only,False
+306,2018,9.97,27.57,1.25,52.2,688.0,12.8055,Chelsea - Clinton,Manhattan,97.61904761904762,True,False,False,Air only,False
+307,2018,10.3,28.69,1.26,39.3,401.0,8.5552,Gramercy Park - Murray Hill,Manhattan,100.0,True,False,False,Air only,False
+308,2018,8.79,24.79,1.12,14.3,102.0,9.5793,Greenwich Village - SoHo,Manhattan,93.65079365079366,True,False,False,Air only,False
+309,2018,8.14,22.94,0.99,78.8,1253.0,21.3933,Union Square - Lower East Side,Manhattan,85.71428571428571,True,False,False,Air only,False
+310,2018,8.94,25.15,1.11,56.7,247.0,10.073,Lower Manhattan,Manhattan,94.44444444444444,True,False,False,Air only,False
+401,2018,8.16,20.89,0.95,51.3,825.0,13.6098,Long Island City - Astoria,Queens,80.55555555555556,True,False,False,Air only,False
+402,2018,7.57,19.9,0.84,37.8,1347.0,14.7813,West Queens,Queens,65.87301587301587,False,False,False,Neither,False
+403,2018,6.9,17.63,0.67,20.5,410.0,15.5195,Flushing - Clearview,Queens,38.888888888888886,False,False,False,Neither,False
+404,2018,6.48,15.77,0.61,14.0,92.0,7.7225,Bayside - Little Neck,Queens,17.46031746031746,False,False,False,Neither,False
+405,2018,6.99,17.94,0.69,32.9,645.0,10.5979,Ridgewood - Forest Hills,Queens,44.44444444444444,False,False,False,Neither,False
+406,2018,6.55,17.34,0.63,33.8,253.0,12.8526,Fresh Meadows,Queens,26.984126984126988,False,False,False,Neither,False
+407,2018,6.56,17.19,0.61,45.4,987.0,12.9189,Southwest Queens,Queens,25.0,False,False,False,Neither,False
+408,2018,6.69,17.55,0.63,62.3,1555.0,12.9408,Jamaica,Queens,31.349206349206344,False,False,False,Neither,False
+409,2018,6.42,16.21,0.57,43.9,721.0,6.4903,Southeast Queens,Queens,15.079365079365077,False,False,False,Neither,False
+410,2018,6.06,10.52,0.39,110.4,983.0,18.8556,Rockaways,Queens,2.380952380952381,False,False,False,Neither,False
+501,2018,6.78,16.77,0.66,135.3,690.0,20.7599,Port Richmond,Staten Island,30.952380952380953,False,True,False,Asthma only,False
+502,2018,6.36,14.26,0.58,95.5,864.0,18.9401,Stapleton - St. George,Staten Island,10.317460317460316,False,False,False,Neither,False
+503,2018,6.63,13.57,0.59,42.1,281.0,9.5469,Willowbrook,Staten Island,15.079365079365077,False,False,False,Neither,False
+504,2018,6.18,11.05,0.52,26.6,375.0,7.8355,South Beach - Tottenville,Staten Island,5.555555555555555,False,False,False,Neither,False
+101,2019,6.71,13.5,0.67,44.0,331.0,15.0757,Kingsbridge - Riverdale,Bronx,38.492063492063494,False,False,False,Neither,False
+102,2019,6.68,14.67,0.7,123.6,1999.0,15.2901,Northeast Bronx,Bronx,41.269841269841265,False,True,False,Asthma only,False
+103,2019,6.7,15.17,0.72,123.8,2597.0,29.3587,Fordham - Bronx Pk,Bronx,44.44444444444444,False,True,False,Asthma only,True
+104,2019,6.74,15.47,0.69,102.3,2463.0,21.6132,Pelham - Throgs Neck,Bronx,46.03174603174603,False,False,False,Neither,False
+105,2019,7.23,17.64,0.8,189.2,3138.0,36.9555,Crotona - Tremont,Bronx,65.87301587301587,False,True,False,Asthma only,True
+106,2019,7.14,18.76,0.82,219.3,3682.0,36.6046,High Bridge - Morrisania,Bronx,71.42857142857143,False,True,False,Asthma only,True
+107,2019,7.52,18.75,0.91,237.1,2534.0,38.6543,Hunts Point - Mott Haven,Bronx,76.98412698412699,True,True,True,Both,True
+201,2019,8.56,21.4,0.95,43.2,429.0,21.2528,Greenpoint,Brooklyn,88.88888888888889,True,False,False,Air only,False
+202,2019,7.44,19.98,0.77,57.2,1131.0,14.137,Downtown - Heights - Slope,Brooklyn,72.61904761904762,False,False,False,Neither,False
+203,2019,6.61,17.69,0.64,134.9,3640.0,23.6034,Bedford Stuyvesant - Crown Heights,Brooklyn,49.206349206349216,False,True,False,Asthma only,True
+204,2019,6.56,15.81,0.61,160.1,2381.0,27.0103,East New York,Brooklyn,39.285714285714285,False,True,False,Asthma only,True
+205,2019,7.32,18.46,0.73,41.9,395.0,25.7792,Sunset Park,Brooklyn,62.69841269841269,False,False,False,Neither,True
+206,2019,6.32,16.66,0.57,21.7,520.0,23.9424,Borough Park,Brooklyn,38.888888888888886,False,False,False,Neither,True
+207,2019,6.31,16.27,0.57,92.1,2206.0,14.8636,East Flatbush - Flatbush,Brooklyn,37.3015873015873,False,False,False,Neither,False
+208,2019,6.15,13.14,0.49,81.3,1340.0,11.0195,Canarsie - Flatlands,Brooklyn,11.904761904761905,False,False,False,Neither,False
+209,2019,6.21,15.7,0.55,21.0,357.0,13.6106,Bensonhurst - Bay Ridge,Brooklyn,28.571428571428573,False,False,False,Neither,False
+210,2019,6.04,13.5,0.46,43.2,977.0,18.2692,Coney Island - Sheepshead Bay,Brooklyn,12.301587301587304,False,False,False,Neither,False
+211,2019,7.5,19.67,0.8,138.3,2322.0,28.5056,Williamsburg - Bushwick,Brooklyn,75.3968253968254,True,True,True,Both,True
+301,2019,7.11,17.27,0.76,55.6,1279.0,19.9878,Washington Heights,Manhattan,58.333333333333336,False,False,False,Neither,False
+302,2019,7.0,19.7,0.78,211.0,3235.0,25.2336,Central Harlem - Morningside Heights,Manhattan,67.06349206349208,False,True,False,Asthma only,True
+303,2019,7.11,19.4,0.78,234.4,2176.0,34.1144,East Harlem,Manhattan,66.66666666666667,False,True,False,Asthma only,True
+304,2019,7.38,20.8,0.77,41.3,762.0,10.4557,Upper West Side,Manhattan,73.4126984126984,True,False,False,Air only,False
+305,2019,8.0,22.13,0.81,19.4,316.0,5.4956,Upper East Side,Manhattan,84.92063492063491,True,False,False,Air only,False
+306,2019,10.21,26.02,1.16,43.2,650.0,12.2846,Chelsea - Clinton,Manhattan,99.20634920634919,True,False,False,Air only,False
+307,2019,10.09,26.22,1.11,24.7,297.0,7.6776,Gramercy Park - Murray Hill,Manhattan,98.41269841269843,True,False,False,Air only,False
+308,2019,9.65,23.56,1.1,12.9,97.0,8.9517,Greenwich Village - SoHo,Manhattan,94.44444444444444,True,False,False,Air only,False
+309,2019,8.87,21.57,0.97,67.3,1135.0,21.5362,Union Square - Lower East Side,Manhattan,91.26984126984128,True,False,False,Air only,False
+310,2019,8.23,24.17,0.94,47.7,235.0,9.8611,Lower Manhattan,Manhattan,90.47619047619048,True,False,False,Air only,False
+401,2019,7.99,20.24,0.92,44.6,740.0,12.379,Long Island City - Astoria,Queens,83.33333333333333,True,False,False,Air only,False
+402,2019,7.35,18.67,0.8,33.6,1249.0,13.9484,West Queens,Queens,69.84126984126983,False,False,False,Neither,False
+403,2019,6.61,16.26,0.63,19.6,395.0,14.7604,Flushing - Clearview,Queens,43.65079365079365,False,False,False,Neither,False
+404,2019,6.21,14.17,0.54,11.7,83.0,7.2832,Bayside - Little Neck,Queens,20.634920634920633,False,False,False,Neither,False
+405,2019,6.56,16.24,0.64,28.9,606.0,10.1026,Ridgewood - Forest Hills,Queens,42.857142857142854,False,False,False,Neither,False
+406,2019,6.16,15.36,0.57,29.1,234.0,13.0679,Fresh Meadows,Queens,26.984126984126988,False,False,False,Neither,False
+407,2019,6.19,15.13,0.55,45.3,1026.0,11.8735,Southwest Queens,Queens,23.412698412698415,False,False,False,Neither,False
+408,2019,6.24,15.51,0.56,72.8,1898.0,12.0891,Jamaica,Queens,30.158730158730155,False,False,False,Neither,False
+409,2019,6.01,14.5,0.5,47.6,810.0,5.9581,Southeast Queens,Queens,15.079365079365077,False,False,False,Neither,False
+410,2019,5.59,10.04,0.34,103.9,1008.0,18.1283,Rockaways,Queens,2.380952380952381,False,False,False,Neither,False
+501,2019,6.34,15.73,0.63,119.9,656.0,19.1427,Port Richmond,Staten Island,38.492063492063494,False,True,False,Asthma only,False
+502,2019,5.9,13.33,0.54,86.3,835.0,17.3821,Stapleton - St. George,Staten Island,12.301587301587304,False,False,False,Neither,False
+503,2019,5.96,12.21,0.53,33.0,240.0,9.1278,Willowbrook,Staten Island,10.317460317460316,False,False,False,Neither,False
+504,2019,5.81,10.23,0.44,19.7,304.0,6.6173,South Beach - Tottenville,Staten Island,4.761904761904762,False,False,False,Neither,False
+101,2020,5.89,15.9,0.6,25.4,189.0,15.8698,Kingsbridge - Riverdale,Bronx,45.23809523809524,False,False,False,Neither,False
+102,2020,5.95,16.75,0.58,67.0,1039.0,15.38,Northeast Bronx,Bronx,49.206349206349216,False,True,False,Asthma only,False
+103,2020,6.0,16.98,0.59,75.6,1550.0,28.1262,Fordham - Bronx Pk,Bronx,56.349206349206355,False,True,False,Asthma only,True
+104,2020,6.12,16.19,0.56,65.6,1554.0,20.091,Pelham - Throgs Neck,Bronx,49.603174603174594,False,False,False,Neither,False
+105,2020,6.28,18.5,0.61,129.3,2046.0,36.0282,Crotona - Tremont,Bronx,69.44444444444446,False,True,False,Asthma only,True
+106,2020,6.12,18.92,0.59,150.5,2454.0,35.8373,High Bridge - Morrisania,Bronx,66.66666666666667,False,True,False,Asthma only,True
+107,2020,6.36,18.43,0.62,149.7,1552.0,36.9868,Hunts Point - Mott Haven,Bronx,72.22222222222221,True,True,True,Both,True
+201,2020,7.04,19.63,0.67,25.0,247.0,20.5125,Greenpoint,Brooklyn,89.28571428571429,True,False,False,Air only,False
+202,2020,6.69,18.26,0.58,35.7,719.0,14.3618,Downtown - Heights - Slope,Brooklyn,69.44444444444446,False,False,False,Neither,False
+203,2020,6.2,17.1,0.49,90.5,2485.0,22.2266,Bedford Stuyvesant - Crown Heights,Brooklyn,50.396825396825406,False,True,False,Asthma only,True
+204,2020,6.02,15.74,0.47,94.2,1424.0,25.6435,East New York,Brooklyn,39.285714285714285,False,True,False,Asthma only,True
+205,2020,6.47,16.77,0.55,26.4,245.0,22.2218,Sunset Park,Brooklyn,57.93650793650793,False,False,False,Neither,True
+206,2020,5.94,16.0,0.45,10.3,249.0,22.8003,Borough Park,Brooklyn,31.74603174603175,False,False,False,Neither,True
+207,2020,5.97,16.07,0.45,57.1,1350.0,14.0373,East Flatbush - Flatbush,Brooklyn,35.31746031746032,False,False,False,Neither,False
+208,2020,5.69,13.76,0.41,52.4,850.0,11.0237,Canarsie - Flatlands,Brooklyn,12.301587301587304,False,False,False,Neither,False
+209,2020,5.93,14.81,0.44,10.0,171.0,13.5452,Bensonhurst - Bay Ridge,Brooklyn,25.0,False,False,False,Neither,False
+210,2020,5.7,13.78,0.38,22.9,527.0,18.0113,Coney Island - Sheepshead Bay,Brooklyn,12.301587301587304,False,False,False,Neither,False
+211,2020,6.72,18.5,0.58,87.6,1499.0,28.3472,Williamsburg - Bushwick,Brooklyn,72.61904761904762,True,True,True,Both,True
+301,2020,6.29,18.08,0.63,31.4,704.0,19.3776,Washington Heights,Manhattan,69.84126984126983,False,False,False,Neither,False
+302,2020,6.35,18.99,0.58,127.1,1915.0,24.0217,Central Harlem - Morningside Heights,Manhattan,70.63492063492065,True,True,True,Both,True
+303,2020,6.37,18.77,0.57,148.7,1360.0,32.4021,East Harlem,Manhattan,67.06349206349208,False,True,False,Asthma only,True
+304,2020,6.35,19.62,0.57,21.2,404.0,10.8188,Upper West Side,Manhattan,68.25396825396827,False,False,False,Neither,False
+305,2020,6.72,20.89,0.57,11.7,199.0,6.1769,Upper East Side,Manhattan,76.19047619047619,True,False,False,Air only,False
+306,2020,8.5,23.87,0.71,32.7,462.0,11.3836,Chelsea - Clinton,Manhattan,99.20634920634919,True,False,False,Air only,False
+307,2020,8.18,24.27,0.67,13.2,161.0,7.5694,Gramercy Park - Murray Hill,Manhattan,96.42857142857143,True,False,False,Air only,False
+308,2020,8.22,21.32,0.69,10.8,80.0,8.2913,Greenwich Village - SoHo,Manhattan,96.03174603174604,True,False,False,Air only,False
+309,2020,7.76,19.69,0.64,38.0,633.0,21.666,Union Square - Lower East Side,Manhattan,90.47619047619048,True,False,False,Air only,False
+310,2020,7.42,21.55,0.63,24.5,117.0,10.5684,Lower Manhattan,Manhattan,90.47619047619048,True,False,False,Air only,False
+401,2020,6.83,18.94,0.63,25.9,434.0,11.327,Long Island City - Astoria,Queens,83.33333333333333,True,False,False,Air only,False
+402,2020,6.56,17.79,0.57,18.7,698.0,12.8881,West Queens,Queens,63.88888888888888,False,False,False,Neither,False
+403,2020,6.24,15.59,0.51,10.4,204.0,14.4029,Flushing - Clearview,Queens,44.44444444444444,False,False,False,Neither,False
+404,2020,6.0,13.16,0.45,4.3,32.0,7.0715,Bayside - Little Neck,Queens,26.587301587301585,False,False,False,Neither,False
+405,2020,6.11,15.74,0.49,18.3,382.0,9.1871,Ridgewood - Forest Hills,Queens,41.269841269841265,False,False,False,Neither,False
+406,2020,5.95,14.4,0.46,17.7,131.0,12.372,Fresh Meadows,Queens,29.761904761904763,False,False,False,Neither,False
+407,2020,5.91,14.75,0.43,26.2,586.0,11.2813,Southwest Queens,Queens,21.825396825396826,False,False,False,Neither,False
+408,2020,5.97,14.24,0.43,46.3,1191.0,11.7422,Jamaica,Queens,25.396825396825392,False,False,False,Neither,False
+409,2020,5.78,13.02,0.4,26.8,451.0,6.3322,Southeast Queens,Queens,11.904761904761905,False,False,False,Neither,False
+410,2020,5.33,10.55,0.31,64.3,625.0,17.0162,Rockaways,Queens,2.380952380952381,False,False,False,Neither,False
+501,2020,5.93,14.15,0.53,71.4,380.0,16.8609,Port Richmond,Staten Island,30.55555555555556,False,True,False,Asthma only,False
+502,2020,5.7,12.56,0.46,53.2,523.0,14.9973,Stapleton - St. George,Staten Island,17.857142857142858,False,False,False,Neither,False
+503,2020,5.62,11.78,0.46,23.1,156.0,9.1268,Willowbrook,Staten Island,15.079365079365077,False,False,False,Neither,False
+504,2020,5.34,10.56,0.41,14.0,207.0,6.8154,South Beach - Tottenville,Staten Island,6.746031746031747,False,False,False,Neither,False
+101,2021,6.5658,14.7702,0.6559,35.2,249.0,16.1624,Kingsbridge - Riverdale,Bronx,38.888888888888886,False,False,False,Neither,False
+102,2021,6.4935,15.978,0.6607,82.9,1266.0,14.8187,Northeast Bronx,Bronx,42.857142857142854,False,True,False,Asthma only,False
+103,2021,6.5826,16.0345,0.6589,74.9,1489.0,27.7376,Fordham - Bronx Pk,Bronx,47.61904761904762,False,True,False,Asthma only,True
+104,2021,6.5976,16.0094,0.6704,70.3,1593.0,20.3036,Pelham - Throgs Neck,Bronx,48.41269841269841,False,False,False,Neither,False
+105,2021,6.795,17.6419,0.7588,140.3,2190.0,33.5579,Crotona - Tremont,Bronx,67.46031746031746,False,True,False,Asthma only,True
+106,2021,6.6298,18.04,0.7121,136.5,2159.0,35.7903,High Bridge - Morrisania,Bronx,63.4920634920635,False,True,False,Asthma only,True
+107,2021,6.98,18.5167,0.7639,145.9,1499.0,36.2596,Hunts Point - Mott Haven,Bronx,74.6031746031746,True,True,True,Both,True
+201,2021,7.6704,20.5549,0.8675,22.6,221.0,17.1015,Greenpoint,Brooklyn,92.06349206349206,True,False,False,Air only,False
+202,2021,7.0993,18.7817,0.7104,35.5,688.0,13.6731,Downtown - Heights - Slope,Brooklyn,73.80952380952381,False,False,False,Neither,False
+203,2021,6.6054,17.1187,0.5897,77.0,2081.0,21.5549,Bedford Stuyvesant - Crown Heights,Brooklyn,51.587301587301596,False,True,False,Asthma only,True
+204,2021,6.5495,16.1221,0.5856,70.6,1065.0,24.334,East New York,Brooklyn,43.65079365079365,False,False,False,Neither,True
+205,2021,6.9899,18.029,0.6952,32.3,300.0,20.7568,Sunset Park,Brooklyn,65.07936507936508,False,False,False,Neither,False
+206,2021,6.4314,16.7414,0.539,10.7,245.0,21.8185,Borough Park,Brooklyn,34.523809523809526,False,False,False,Neither,True
+207,2021,6.4366,16.3764,0.553,65.4,1497.0,13.3358,East Flatbush - Flatbush,Brooklyn,38.888888888888886,False,False,False,Neither,False
+208,2021,6.2668,14.2787,0.5055,42.0,657.0,11.5753,Canarsie - Flatlands,Brooklyn,14.285714285714286,False,False,False,Neither,False
+209,2021,6.4314,16.0318,0.5516,9.3,143.0,14.4313,Bensonhurst - Bay Ridge,Brooklyn,33.73015873015873,False,False,False,Neither,False
+210,2021,6.2701,14.6834,0.4853,25.4,535.0,18.7291,Coney Island - Sheepshead Bay,Brooklyn,15.079365079365077,False,False,False,Neither,False
+211,2021,7.248,19.0386,0.7224,80.1,1335.0,27.1244,Williamsburg - Bushwick,Brooklyn,80.15873015873015,True,True,True,Both,True
+301,2021,6.8633,17.1012,0.7876,42.0,909.0,18.3744,Washington Heights,Manhattan,70.63492063492065,False,False,False,Neither,False
+302,2021,6.7825,18.2066,0.6904,136.2,1991.0,23.9413,Central Harlem - Morningside Heights,Manhattan,61.11111111111112,False,True,False,Asthma only,True
+303,2021,6.7889,18.2786,0.7053,152.6,1355.0,31.879,East Harlem,Manhattan,65.07936507936508,False,True,False,Asthma only,True
+304,2021,6.8,19.1688,0.7034,21.5,356.0,11.0305,Upper West Side,Manhattan,70.63492063492065,False,False,False,Neither,False
+305,2021,7.0188,20.3074,0.7216,13.8,208.0,6.7898,Upper East Side,Manhattan,78.57142857142857,True,False,False,Air only,False
+306,2021,8.4412,23.3183,0.9168,36.5,487.0,11.8878,Chelsea - Clinton,Manhattan,99.20634920634919,True,False,False,Air only,False
+307,2021,8.1548,23.5447,0.8636,18.3,193.0,7.941,Gramercy Park - Murray Hill,Manhattan,96.03174603174604,True,False,False,Air only,False
+308,2021,8.2247,21.3003,0.8693,8.0,54.0,9.4436,Greenwich Village - SoHo,Manhattan,96.03174603174604,True,False,False,Air only,False
+309,2021,7.796,19.5528,0.7727,39.2,607.0,21.9573,Union Square - Lower East Side,Manhattan,88.0952380952381,True,False,False,Air only,True
+310,2021,7.5815,21.4864,0.805,33.1,148.0,9.554,Lower Manhattan,Manhattan,91.26984126984128,True,False,False,Air only,False
+401,2021,7.1955,19.0003,0.7548,29.9,497.0,11.0488,Long Island City - Astoria,Queens,79.36507936507937,True,False,False,Air only,False
+402,2021,7.1366,18.5647,0.7661,23.2,842.0,12.4963,West Queens,Queens,79.36507936507937,True,False,False,Air only,False
+403,2021,6.4516,15.6623,0.5872,11.7,218.0,14.0526,Flushing - Clearview,Queens,37.3015873015873,False,False,False,Neither,False
+404,2021,6.291,13.9123,0.5472,6.0,44.0,7.7729,Bayside - Little Neck,Queens,18.253968253968257,False,False,False,Neither,False
+405,2021,6.5439,16.044,0.5918,17.5,339.0,9.1488,Ridgewood - Forest Hills,Queens,44.44444444444444,False,False,False,Neither,False
+406,2021,6.2653,14.8988,0.554,16.8,125.0,11.4996,Fresh Meadows,Queens,23.80952380952381,False,False,False,Neither,False
+407,2021,6.2978,15.0972,0.5219,31.6,696.0,10.3667,Southwest Queens,Queens,21.428571428571427,False,False,False,Neither,False
+408,2021,6.4291,15.2994,0.551,48.3,1214.0,12.0425,Jamaica,Queens,27.777777777777775,False,False,False,Neither,False
+409,2021,6.2296,14.2539,0.5118,32.8,530.0,6.2109,Southeast Queens,Queens,11.11111111111111,False,False,False,Neither,False
+410,2021,5.9197,11.4069,0.3893,74.9,699.0,17.9638,Rockaways,Queens,3.174603174603174,False,True,False,Asthma only,False
+501,2021,6.3667,15.6608,0.5855,75.0,404.0,16.9849,Port Richmond,Staten Island,30.952380952380953,False,True,False,Asthma only,False
+502,2021,6.2495,14.2777,0.542,48.4,467.0,13.0509,Stapleton - St. George,Staten Island,15.873015873015875,False,False,False,Neither,False
+503,2021,6.1786,13.2647,0.5327,21.3,141.0,9.3371,Willowbrook,Staten Island,10.317460317460316,False,False,False,Neither,False
+504,2021,6.0432,11.3031,0.4733,13.8,203.0,6.6727,South Beach - Tottenville,Staten Island,3.968253968253969,False,False,False,Neither,False
+101,2022,6.0468,14.5291,0.663,43.9,302.0,16.45,Kingsbridge - Riverdale,Bronx,46.03174603174603,False,False,False,Neither,False
+102,2022,6.0326,15.4045,0.6459,99.8,1485.0,16.47,Northeast Bronx,Bronx,50.0,False,True,False,Asthma only,False
+103,2022,6.1266,15.3453,0.7005,107.2,2019.0,26.98,Fordham - Bronx Pk,Bronx,61.11111111111112,False,True,False,Asthma only,True
+104,2022,6.0644,15.8033,0.6424,82.3,1810.0,20.98,Pelham - Throgs Neck,Bronx,52.38095238095238,False,False,False,Neither,False
+105,2022,6.233,17.152,0.7307,160.2,2461.0,35.1,Crotona - Tremont,Bronx,73.01587301587303,False,True,False,Asthma only,True
+106,2022,6.0677,17.2052,0.7185,168.4,2604.0,36.31,High Bridge - Morrisania,Bronx,68.25396825396827,False,True,False,Asthma only,True
+107,2022,6.2408,17.3517,0.7472,184.4,1903.0,33.55,Hunts Point - Mott Haven,Bronx,78.57142857142857,True,True,True,Both,True
+201,2022,6.4972,18.3967,0.6928,35.0,351.0,17.38,Greenpoint,Brooklyn,80.95238095238095,True,False,False,Air only,False
+202,2022,6.388,17.9969,0.6485,40.9,826.0,13.35,Downtown - Heights - Slope,Brooklyn,73.01587301587303,False,False,False,Neither,False
+203,2022,5.931,16.1673,0.5538,98.9,2657.0,22.56,Bedford Stuyvesant - Crown Heights,Brooklyn,48.41269841269841,False,True,False,Asthma only,True
+204,2022,5.7478,15.6303,0.5396,101.7,1506.0,23.49,East New York,Brooklyn,42.06349206349206,False,True,False,Asthma only,True
+205,2022,6.1827,17.3233,0.6298,34.2,308.0,20.88,Sunset Park,Brooklyn,61.11111111111112,False,False,False,Neither,False
+206,2022,5.6651,14.9825,0.5022,17.5,397.0,21.54,Borough Park,Brooklyn,34.126984126984134,False,False,False,Neither,True
+207,2022,5.6409,15.0165,0.4926,75.3,1690.0,13.87,East Flatbush - Flatbush,Brooklyn,32.53968253968254,False,False,False,Neither,False
+208,2022,5.3505,13.4292,0.4487,59.8,887.0,11.88,Canarsie - Flatlands,Brooklyn,11.904761904761905,False,False,False,Neither,False
+209,2022,5.5846,14.3711,0.4899,14.4,218.0,15.03,Bensonhurst - Bay Ridge,Brooklyn,23.015873015873016,False,False,False,Neither,False
+210,2022,5.4011,13.0586,0.4363,32.0,658.0,19.47,Coney Island - Sheepshead Bay,Brooklyn,11.11111111111111,False,False,False,Neither,False
+211,2022,6.4113,17.3798,0.6497,91.3,1500.0,27.0,Williamsburg - Bushwick,Brooklyn,73.80952380952381,True,True,True,Both,True
+301,2022,6.2873,16.8641,0.7392,49.1,1006.0,18.35,Washington Heights,Manhattan,74.6031746031746,True,False,False,Air only,False
+302,2022,6.2456,16.8662,0.697,143.9,2128.0,25.13,Central Harlem - Morningside Heights,Manhattan,69.84126984126983,False,True,False,Asthma only,True
+303,2022,6.1483,16.6889,0.6738,165.8,1446.0,32.4,East Harlem,Manhattan,61.11111111111112,False,True,False,Asthma only,True
+304,2022,6.1117,18.1594,0.6991,24.3,425.0,10.96,Upper West Side,Manhattan,73.01587301587303,False,False,False,Neither,False
+305,2022,6.3614,18.8132,0.6947,15.5,254.0,7.31,Upper East Side,Manhattan,80.15873015873015,True,False,False,Air only,False
+306,2022,8.3785,22.8796,0.8788,33.6,461.0,11.91,Chelsea - Clinton,Manhattan,99.20634920634919,True,False,False,Air only,False
+307,2022,7.8977,22.9349,0.8228,16.3,185.0,7.96,Gramercy Park - Murray Hill,Manhattan,96.82539682539682,True,False,False,Air only,False
+308,2022,8.0458,20.452,0.8532,8.9,61.0,9.18,Greenwich Village - SoHo,Manhattan,96.03174603174604,True,False,False,Air only,False
+309,2022,7.4515,18.0288,0.732,38.9,624.0,21.49,Union Square - Lower East Side,Manhattan,87.3015873015873,True,False,False,Air only,True
+310,2022,7.1052,20.8057,0.8012,24.0,115.0,10.31,Lower Manhattan,Manhattan,92.85714285714286,True,False,False,Air only,False
+401,2022,6.441,17.376,0.6931,32.6,537.0,11.52,Long Island City - Astoria,Queens,76.98412698412699,True,False,False,Air only,False
+402,2022,6.1957,16.9358,0.6365,22.8,801.0,13.06,West Queens,Queens,60.31746031746031,False,False,False,Neither,False
+403,2022,5.8537,15.167,0.5474,12.7,233.0,14.08,Flushing - Clearview,Queens,42.06349206349206,False,False,False,Neither,False
+404,2022,5.5894,14.8232,0.4729,10.2,72.0,7.02,Bayside - Little Neck,Queens,24.603174603174608,False,False,False,Neither,False
+405,2022,5.7542,15.2081,0.5445,19.5,375.0,9.64,Ridgewood - Forest Hills,Queens,41.269841269841265,False,False,False,Neither,False
+406,2022,5.5003,14.8473,0.5002,18.8,139.0,11.73,Fresh Meadows,Queens,26.19047619047619,False,False,False,Neither,False
+407,2022,5.5338,14.2577,0.4904,33.7,711.0,10.22,Southwest Queens,Queens,22.22222222222222,False,False,False,Neither,False
+408,2022,5.6276,14.8601,0.5043,51.6,1263.0,12.43,Jamaica,Queens,32.53968253968254,False,False,False,Neither,False
+409,2022,5.4007,14.1131,0.4521,32.2,525.0,6.46,Southeast Queens,Queens,15.079365079365077,False,False,False,Neither,False
+410,2022,5.0277,11.4016,0.3876,83.0,760.0,17.86,Rockaways,Queens,3.968253968253969,False,True,False,Asthma only,False
+501,2022,5.5023,13.4989,0.5384,79.5,423.0,16.33,Port Richmond,Staten Island,24.603174603174608,False,False,False,Neither,False
+502,2022,5.3063,13.0811,0.4918,61.0,595.0,12.93,Stapleton - St. George,Staten Island,15.079365079365077,False,False,False,Neither,False
+503,2022,5.2333,11.9026,0.4601,21.0,146.0,9.48,Willowbrook,Staten Island,9.523809523809524,False,False,False,Neither,False
+504,2022,5.0147,9.516,0.4032,15.5,228.0,7.02,South Beach - Tottenville,Staten Island,3.174603174603174,False,False,False,Neither,False
+101,2023,6.8008,14.6142,0.6525,47.6,320.0,16.53,Kingsbridge - Riverdale,Bronx,38.095238095238095,False,False,False,Neither,False
+102,2023,6.8093,14.4804,0.65,112.8,1625.0,16.66,Northeast Bronx,Bronx,37.3015873015873,False,True,False,Asthma only,False
+103,2023,6.8366,15.0046,0.6762,132.3,2443.0,27.66,Fordham - Bronx Pk,Bronx,46.82539682539683,False,True,False,Asthma only,True
+104,2023,6.8824,15.5694,0.6371,100.0,2176.0,21.45,Pelham - Throgs Neck,Bronx,47.61904761904762,False,True,False,Asthma only,False
+105,2023,6.9996,17.2705,0.6931,171.0,2588.0,33.91,Crotona - Tremont,Bronx,68.25396825396827,False,True,False,Asthma only,True
+106,2023,6.9104,17.0841,0.6949,179.0,2717.0,35.26,High Bridge - Morrisania,Bronx,65.07936507936508,False,True,False,Asthma only,True
+107,2023,7.1595,17.5269,0.7342,193.5,1961.0,35.79,Hunts Point - Mott Haven,Bronx,77.77777777777777,True,True,True,Both,True
+201,2023,7.3608,19.316,0.7645,38.5,385.0,16.7,Greenpoint,Brooklyn,89.68253968253968,True,False,False,Air only,False
+202,2023,7.1579,18.2876,0.6605,45.8,918.0,12.51,Downtown - Heights - Slope,Brooklyn,70.63492063492065,False,False,False,Neither,False
+203,2023,6.8196,16.9875,0.5616,116.5,3089.0,22.6,Bedford Stuyvesant - Crown Heights,Brooklyn,49.206349206349216,False,True,False,Asthma only,True
+204,2023,6.7851,17.3412,0.5361,123.3,1791.0,23.43,East New York,Brooklyn,48.41269841269841,False,True,False,Asthma only,True
+205,2023,7.0823,19.1127,0.6253,36.2,325.0,21.97,Sunset Park,Brooklyn,70.63492063492065,False,False,False,Neither,True
+206,2023,6.583,16.3456,0.5176,20.7,462.0,21.52,Borough Park,Brooklyn,37.3015873015873,False,False,False,Neither,True
+207,2023,6.5751,16.1458,0.5188,89.4,1992.0,14.44,East Flatbush - Flatbush,Brooklyn,34.92063492063492,False,False,False,Neither,False
+208,2023,6.4215,14.8625,0.4717,71.5,1041.0,12.66,Canarsie - Flatlands,Brooklyn,15.079365079365077,False,False,False,Neither,False
+209,2023,6.4749,16.3883,0.5151,17.9,270.0,15.04,Bensonhurst - Bay Ridge,Brooklyn,32.53968253968254,False,False,False,Neither,False
+210,2023,6.3535,13.9507,0.4608,34.5,699.0,19.31,Coney Island - Sheepshead Bay,Brooklyn,9.523809523809524,False,False,False,Neither,False
+211,2023,7.2277,18.1598,0.6671,92.1,1525.0,26.16,Williamsburg - Bushwick,Brooklyn,72.22222222222221,True,False,False,Air only,True
+301,2023,6.9838,17.0537,0.7357,52.6,1082.0,18.66,Washington Heights,Manhattan,71.42857142857143,True,False,False,Air only,False
+302,2023,6.9189,16.2941,0.7107,157.9,2333.0,25.22,Central Harlem - Morningside Heights,Manhattan,61.11111111111112,False,True,False,Asthma only,True
+303,2023,6.9021,16.3359,0.6841,176.2,1539.0,32.86,East Harlem,Manhattan,57.93650793650793,False,True,False,Asthma only,True
+304,2023,6.8738,18.3755,0.7213,27.0,489.0,11.51,Upper West Side,Manhattan,69.84126984126983,False,False,False,Neither,False
+305,2023,6.983,18.9808,0.72,14.5,246.0,7.33,Upper East Side,Manhattan,76.19047619047619,True,False,False,Air only,False
+306,2023,8.0768,24.1325,0.9229,33.0,451.0,11.95,Chelsea - Clinton,Manhattan,100.0,True,False,False,Air only,False
+307,2023,7.7552,23.595,0.8809,19.5,226.0,8.87,Gramercy Park - Murray Hill,Manhattan,96.82539682539682,True,False,False,Air only,False
+308,2023,7.8998,22.0656,0.8678,7.7,56.0,8.89,Greenwich Village - SoHo,Manhattan,96.03174603174604,True,False,False,Air only,False
+309,2023,7.4888,18.9678,0.7864,44.6,718.0,20.06,Union Square - Lower East Side,Manhattan,88.88888888888889,True,False,False,Air only,False
+310,2023,7.3354,21.6088,0.858,22.5,110.0,9.74,Lower Manhattan,Manhattan,91.26984126984128,True,False,False,Air only,False
+401,2023,7.2543,18.4102,0.7341,39.1,641.0,11.36,Long Island City - Astoria,Queens,82.53968253968253,True,False,False,Air only,False
+402,2023,7.0683,18.4099,0.6528,30.4,1067.0,13.9,West Queens,Queens,69.84126984126983,False,False,False,Neither,False
+403,2023,6.6793,15.336,0.591,19.2,354.0,14.94,Flushing - Clearview,Queens,38.095238095238095,False,False,False,Neither,False
+404,2023,6.4833,14.9299,0.5185,19.2,134.0,7.64,Bayside - Little Neck,Queens,25.396825396825392,False,False,False,Neither,False
+405,2023,6.7262,16.7321,0.5485,25.9,505.0,10.35,Ridgewood - Forest Hills,Queens,44.44444444444444,False,False,False,Neither,False
+406,2023,6.4587,15.1998,0.5175,23.9,179.0,11.53,Fresh Meadows,Queens,23.80952380952381,False,False,False,Neither,False
+407,2023,6.5163,15.3281,0.4946,40.3,843.0,10.62,Southwest Queens,Queens,24.603174603174608,False,False,False,Neither,False
+408,2023,6.5893,15.4323,0.5094,55.8,1358.0,12.7,Jamaica,Queens,30.158730158730155,False,False,False,Neither,False
+409,2023,6.3868,14.6893,0.4841,39.0,638.0,6.78,Southeast Queens,Queens,14.285714285714286,False,False,False,Neither,False
+410,2023,6.1265,9.3828,0.3899,92.3,838.0,19.66,Rockaways,Queens,3.174603174603174,False,True,False,Asthma only,False
+501,2023,6.4839,16.277,0.5633,84.5,442.0,17.08,Port Richmond,Staten Island,37.3015873015873,False,False,False,Neither,False
+502,2023,6.3056,15.8962,0.5057,66.9,659.0,14.72,Stapleton - St. George,Staten Island,22.22222222222222,False,False,False,Neither,False
+503,2023,6.2865,12.7762,0.4922,26.1,181.0,10.1,Willowbrook,Staten Island,9.523809523809524,False,False,False,Neither,False
+504,2023,6.1195,10.4644,0.45,20.1,289.0,6.68,South Beach - Tottenville,Staten Island,3.968253968253969,False,False,False,Neither,False
+101,2024,6.3342,13.506,0.5669,,,,Kingsbridge - Riverdale,Bronx,38.888888888888886,False,,,,
+102,2024,6.13,13.9825,0.5832,,,,Northeast Bronx,Bronx,37.3015873015873,False,,,,
+103,2024,6.3761,14.1423,0.5861,,,,Fordham - Bronx Pk,Bronx,46.82539682539683,False,,,,
+104,2024,6.2615,14.4295,0.5653,,,,Pelham - Throgs Neck,Bronx,43.65079365079365,False,,,,
+105,2024,6.5791,15.9432,0.6121,,,,Crotona - Tremont,Bronx,61.904761904761905,False,,,,
+106,2024,6.5704,16.1566,0.6118,,,,High Bridge - Morrisania,Bronx,62.69841269841269,False,,,,
+107,2024,6.8859,15.2227,0.709,,,,Hunts Point - Mott Haven,Bronx,71.42857142857143,False,,,,
+201,2024,7.4264,16.9089,0.8185,,,,Greenpoint,Brooklyn,89.68253968253968,True,,,,
+202,2024,7.2321,17.1041,0.6409,,,,Downtown - Heights - Slope,Brooklyn,80.95238095238095,True,,,,
+203,2024,6.5545,15.5136,0.5391,,,,Bedford Stuyvesant - Crown Heights,Brooklyn,50.793650793650784,False,,,,
+204,2024,6.3056,14.5757,0.5275,,,,East New York,Brooklyn,44.44444444444444,False,,,,
+205,2024,7.0646,16.0961,0.6246,,,,Sunset Park,Brooklyn,73.01587301587303,False,,,,
+206,2024,6.2989,14.4532,0.5012,,,,Borough Park,Brooklyn,41.269841269841265,False,,,,
+207,2024,6.2057,14.3879,0.4995,,,,East Flatbush - Flatbush,Brooklyn,35.714285714285715,False,,,,
+208,2024,5.8253,12.3945,0.462,,,,Canarsie - Flatlands,Brooklyn,15.873015873015875,False,,,,
+209,2024,6.1788,14.0752,0.4969,,,,Bensonhurst - Bay Ridge,Brooklyn,31.74603174603175,False,,,,
+210,2024,5.8989,12.2425,0.4549,,,,Coney Island - Sheepshead Bay,Brooklyn,15.079365079365077,False,,,,
+211,2024,7.2034,15.8225,0.6881,,,,Williamsburg - Bushwick,Brooklyn,74.6031746031746,True,,,,
+301,2024,6.6721,16.2647,0.6258,,,,Washington Heights,Manhattan,71.42857142857143,False,,,,
+302,2024,6.8484,16.522,0.6137,,,,Central Harlem - Morningside Heights,Manhattan,71.42857142857143,False,,,,
+303,2024,6.6613,16.1848,0.5897,,,,East Harlem,Manhattan,64.28571428571429,False,,,,
+304,2024,6.7664,18.2889,0.6186,,,,Upper West Side,Manhattan,73.80952380952381,True,,,,
+305,2024,7.0394,18.727,0.6188,,,,Upper East Side,Manhattan,78.57142857142857,True,,,,
+306,2024,9.5135,22.3113,0.801,,,,Chelsea - Clinton,Manhattan,98.41269841269843,True,,,,
+307,2024,8.8919,22.5409,0.7471,,,,Gramercy Park - Murray Hill,Manhattan,95.23809523809524,True,,,,
+308,2024,8.9333,19.5056,0.7559,,,,Greenwich Village - SoHo,Manhattan,95.23809523809524,True,,,,
+309,2024,8.4484,17.6775,0.6978,,,,Union Square - Lower East Side,Manhattan,87.3015873015873,True,,,,
+310,2024,7.9565,20.0626,0.7508,,,,Lower Manhattan,Manhattan,92.85714285714286,True,,,,
+401,2024,7.3102,16.0606,0.7452,,,,Long Island City - Astoria,Queens,80.15873015873015,True,,,,
+402,2024,6.7848,15.7825,0.6453,,,,West Queens,Queens,69.04761904761905,False,,,,
+403,2024,5.9872,14.3812,0.55,,,,Flushing - Clearview,Queens,34.92063492063492,False,,,,
+404,2024,5.4555,14.0612,0.4313,,,,Bayside - Little Neck,Queens,15.873015873015875,False,,,,
+405,2024,6.2266,14.5885,0.5098,,,,Ridgewood - Forest Hills,Queens,42.06349206349206,False,,,,
+406,2024,5.5736,14.4065,0.454,,,,Fresh Meadows,Queens,21.428571428571427,False,,,,
+407,2024,5.8298,13.6761,0.4827,,,,Southwest Queens,Queens,23.015873015873016,False,,,,
+408,2024,5.7751,13.8288,0.471,,,,Jamaica,Queens,21.428571428571427,False,,,,
+409,2024,5.3664,12.9732,0.4165,,,,Southeast Queens,Queens,7.936507936507938,False,,,,
+410,2024,5.2639,10.0686,0.3715,,,,Rockaways,Queens,2.380952380952381,False,,,,
+501,2024,6.4011,13.3137,0.5766,,,,Port Richmond,Staten Island,40.476190476190474,False,,,,
+502,2024,6.0527,13.1442,0.4658,,,,Stapleton - St. George,Staten Island,22.22222222222222,False,,,,
+503,2024,6.0192,12.008,0.4589,,,,Willowbrook,Staten Island,16.666666666666668,False,,,,
+504,2024,5.7518,10.9508,0.4309,,,,South Beach - Tottenville,Staten Island,7.936507936507938,False,,,,
+101,2025,6.4083,14.7661,0.3902,,,,Kingsbridge - Riverdale,Bronx,34.92063492063492,False,,,,
+102,2025,6.3518,14.8334,0.404,,,,Northeast Bronx,Bronx,41.269841269841265,False,,,,
+103,2025,6.4644,15.152,0.4339,,,,Fordham - Bronx Pk,Bronx,53.17460317460317,False,,,,
+104,2025,6.4274,15.0595,0.4257,,,,Pelham - Throgs Neck,Bronx,49.206349206349216,False,,,,
+105,2025,6.4788,16.9014,0.4456,,,,Crotona - Tremont,Bronx,62.69841269841269,False,,,,
+106,2025,6.3837,17.0093,0.4486,,,,High Bridge - Morrisania,Bronx,61.11111111111112,False,,,,
+107,2025,6.799,15.8545,0.5861,,,,Hunts Point - Mott Haven,Bronx,76.19047619047619,True,,,,
+201,2025,7.0538,17.252,0.5787,,,,Greenpoint,Brooklyn,84.92063492063491,True,,,,
+202,2025,6.748,17.6892,0.4881,,,,Downtown - Heights - Slope,Brooklyn,74.6031746031746,True,,,,
+203,2025,6.3488,16.1816,0.4246,,,,Bedford Stuyvesant - Crown Heights,Brooklyn,50.793650793650784,False,,,,
+204,2025,6.2456,15.0869,0.428,,,,East New York,Brooklyn,45.23809523809524,False,,,,
+205,2025,6.7901,16.6635,0.4931,,,,Sunset Park,Brooklyn,71.42857142857143,False,,,,
+206,2025,6.1304,15.1981,0.398,,,,Borough Park,Brooklyn,37.3015873015873,False,,,,
+207,2025,6.1437,15.3011,0.4003,,,,East Flatbush - Flatbush,Brooklyn,39.682539682539684,False,,,,
+208,2025,5.9743,13.388,0.3936,,,,Canarsie - Flatlands,Brooklyn,18.253968253968257,False,,,,
+209,2025,6.0909,14.7152,0.3961,,,,Bensonhurst - Bay Ridge,Brooklyn,30.158730158730155,False,,,,
+210,2025,5.9894,13.0129,0.3904,,,,Coney Island - Sheepshead Bay,Brooklyn,15.873015873015875,False,,,,
+211,2025,6.9583,16.2094,0.5132,,,,Williamsburg - Bushwick,Brooklyn,74.6031746031746,True,,,,
+301,2025,6.5693,17.4511,0.4994,,,,Washington Heights,Manhattan,73.80952380952381,False,,,,
+302,2025,6.6374,17.3254,0.4685,,,,Central Harlem - Morningside Heights,Manhattan,70.63492063492065,False,,,,
+303,2025,6.516,16.8661,0.4519,,,,East Harlem,Manhattan,64.28571428571429,False,,,,
+304,2025,6.5392,18.8396,0.5148,,,,Upper West Side,Manhattan,77.77777777777777,True,,,,
+305,2025,6.7886,18.8849,0.5185,,,,Upper East Side,Manhattan,82.53968253968253,True,,,,
+306,2025,8.7825,22.1947,0.603,,,,Chelsea - Clinton,Manhattan,98.41269841269843,True,,,,
+307,2025,8.3588,22.3071,0.6228,,,,Gramercy Park - Murray Hill,Manhattan,99.20634920634919,True,,,,
+308,2025,8.3166,19.9244,0.5462,,,,Greenwich Village - SoHo,Manhattan,92.06349206349206,True,,,,
+309,2025,7.9608,18.1268,0.501,,,,Union Square - Lower East Side,Manhattan,84.92063492063491,True,,,,
+310,2025,7.4603,20.2808,0.5799,,,,Lower Manhattan,Manhattan,92.85714285714286,True,,,,
+401,2025,6.9703,16.298,0.5248,,,,Long Island City - Astoria,Queens,78.57142857142857,True,,,,
+402,2025,6.9065,15.9713,0.4855,,,,West Queens,Queens,68.25396825396827,False,,,,
+403,2025,6.293,14.446,0.4082,,,,Flushing - Clearview,Queens,37.6984126984127,False,,,,
+404,2025,6.078,13.799,0.3675,,,,Bayside - Little Neck,Queens,16.666666666666668,False,,,,
+405,2025,6.303,14.8576,0.4082,,,,Ridgewood - Forest Hills,Queens,41.666666666666664,False,,,,
+406,2025,6.0365,14.368,0.3755,,,,Fresh Meadows,Queens,19.841269841269842,False,,,,
+407,2025,6.0867,13.9614,0.3913,,,,Southwest Queens,Queens,24.603174603174608,False,,,,
+408,2025,6.1944,13.5888,0.4021,,,,Jamaica,Queens,30.952380952380953,False,,,,
+409,2025,6.024,12.5381,0.3801,,,,Southeast Queens,Queens,13.492063492063494,False,,,,
+410,2025,5.7748,10.3255,0.3681,,,,Rockaways,Queens,4.761904761904762,False,,,,
+501,2025,5.9892,13.0295,0.4116,,,,Port Richmond,Staten Island,24.603174603174608,False,,,,
+502,2025,5.8796,13.1959,0.369,,,,Stapleton - St. George,Staten Island,11.11111111111111,False,,,,
+503,2025,5.8452,11.5076,0.3953,,,,Willowbrook,Staten Island,13.492063492063494,False,,,,
+504,2025,5.7056,9.9313,0.3827,,,,South Beach - Tottenville,Staten Island,6.349206349206348,False,,,,
